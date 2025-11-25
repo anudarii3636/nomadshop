@@ -1,0 +1,124 @@
+/* ==== Sale Card ==== */
+.sale-card {
+  width: 300px;
+  min-width: 300px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+  overflow: hidden;
+  transition: 0.25s;
+
+  /* ➜ Хоорондын зайг алга болгох үндсэн тохиргоо */
+  margin: 0;        /* ← заавал 0 болго */
+}
+
+
+.sale-card:hover {
+  transform: translateY(-4px);
+}
+
+.sale-img-box {
+  position: relative;
+  width: 100%;
+  height: 240px;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.sale-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ----------------------------- */
+/*      NEW SVG HEART STYLE      */
+/* ----------------------------- */
+/* ----------------------------- */
+/*      SALE CARD HEART ICON     */
+/* ----------------------------- */
+.sale-icon {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+/* 기본: outline 하트 */
+.sale-icon svg {
+  width: 28px;
+  height: 28px;
+  stroke: black;
+  fill: none;
+}
+
+/* hover 확대 */
+.sale-icon:hover {
+  transform: scale(1.1);
+}
+
+/* 클릭 시 전체 빨간색 */
+.sale-icon.liked svg {
+  stroke: red;
+  fill: red;
+}
+
+.sale-info {
+  margin-top: 12px;
+}
+
+.sale-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: black;
+}
+
+.discounted-price-section {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #121212; /* хар өнгө */
+}
+
+.discount-percent {
+  color: #D7263D; /* улаан өнгө */
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: #999;
+  font-size: 17px;
+  margin-top: 4px;
+}
+
+
+
+
+.today-sale-cards {
+  display: flex;
+  justify-content: center;
+  gap: 26px;
+  margin-top: 20px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 30px;
+  font-weight: 800;
+  color: #F9D400;
+  margin-top: 50px;
+}

@@ -1,0 +1,5 @@
+/* Keeping App minimal so MainPage.css can style everything */
+body {
+  margin: 0;
+  padding: 0;
+}

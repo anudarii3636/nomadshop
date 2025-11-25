@@ -1,0 +1,37 @@
+.todaydeal-header {
+  width: 100%;
+  margin: 30px 0;
+  background-color: #F9D400;  /* шар өнгө */
+  padding: 60px 0px;             /* дээд, доод padding */
+  border-radius: 12px;
+  position: relative;
+}
+
+.todaydeal-title {
+  font-size: 38px;
+  font-weight: 900;
+  color: #121212;             /* хар өнгө */
+  letter-spacing: -1px;
+  position: absolute;
+  top: 50%;                   /* дээдээс төвд */
+  right: 1400px;               /* баруун талаас px-ээр байрлал */
+  transform: translateY(-50%);
+}
+
+.todaydeal-more {
+  position: absolute;
+  top: 50%;
+  right: 350px;                /* title-аас баруун тийш 120px зайтай */
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #121212;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.todaydeal-more:hover {
+  color: white;
+}
